@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="/style.css">
+
+
+</head>
+<body>
+    
+
+<div class="box">
+    <div class="inside">
+
+            <h3>Random String Generator</h3>
+
+            <div class="count">
+                <p>String should be </p>
+                <!-- INPUT -->
+                    <div class="ui-widget" style="display: flex; flex-direction: column; margin-left: 5px;margin-right: 5px;">
+                        <input class="char-tags" size="2">
+                    </div>
+                <p>characters long.</p>
+            </div>
+
+            
+            <p>Which characters are allowed to occur in settings?</p>
+            
+            <!-- CHECK BOXES -->
+            <div class="widget">
+                <div class="widget-1">
+                    <input type="checkbox" name="numeric" id="checkbox-numeric">
+                    <label for="checkbox-numeric">Numeric digits (0-9)</label>
+                </div>
+                <div class="widget-2">
+                    <input type="checkbox" name="uppercase" id="checkbox-uppercase">
+                    <label for="checkbox-uppercase">Uppercase letters (A-Z)</label>
+                </div>
+                <div class="widget-3">
+                    <input type="checkbox" name="lowercase" id="checkbox-lowercase">
+                    <label for="checkbox-lowercase">Lowercase letters (a-z)</label>
+                </div>
+            </div>
+
+
+            <button class="ui-button ui-widget ui-corner-all" id="generate-button">Generate</button>
+
+            <hr>
+            <!-- RESULTS -->
+            <div class="result">
+                <h3>Result:</h3>
+                <div class="ui-widget" >
+                        <input class="result-tags" >
+                    </div>
+            </div>
+            
+    
+    </div>
+</div>
+
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="/script.js"></script>
+</body>
+</html>

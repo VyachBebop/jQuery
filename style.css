@@ -1,0 +1,21 @@
+.box {
+  background-color: rgb(241, 210, 231);
+  height: 330px;
+  width: 450px;
+  margin: auto;
+  border: 1px solid black;
+}
+.box .inside {
+  margin-left: 15px;
+}
+.box .inside .count {
+  display: flex;
+  align-items: center;
+}
+.box .inside .ui-button {
+  margin-top: 10px;
+}
+.box .inside .result {
+  display: flex;
+  align-items: center;
+}/*# sourceMappingURL=style.css.map */

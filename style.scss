@@ -1,0 +1,26 @@
+
+.box{
+    background-color: rgb(241, 210, 231);
+    height: 330px;
+    width: 450px;
+    margin: auto;
+    border: 1px solid black;
+    
+
+    .inside{
+    margin-left: 15px;
+    
+    .count{
+        display: flex;
+        align-items: center;
+    }
+    .ui-button{
+        margin-top: 10px;
+    }
+    .result{
+        display: flex;
+        align-items: center;
+    }
+    
+}
+}
